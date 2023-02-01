@@ -9,7 +9,7 @@ Note that for clarity, this wiki uses the older name of ".NET Core" to identify 
   * Object session
   * Session sharing
 * Request pipeline
-* [.NET Framework bridge](https://github.com/CoreForms/docs/wiki/.NET-Framework-Bridge)
+* [.NET Framework Bridge](https://github.com/CoreForms/docs/wiki/.NET-Framework-Bridge)
 * Development environments
   * Local setup
   * Hosting
