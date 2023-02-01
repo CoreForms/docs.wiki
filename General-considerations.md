@@ -22,7 +22,7 @@ We recommend the following steps:
 2. Create a small test application to try out solutions to hard migration problems
 3. Estimate effort and identify remaining risks
 
-## Isolate migration concerns
+# Isolate migration concerns
 
 Before you port a complex application to .NET Core, you shoud gather some experience with .NET Core and generic upgrade mechanisms. 
 
