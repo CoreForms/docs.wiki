@@ -10,7 +10,7 @@ Please note that these tests are based on samples and give a general idea of wha
 ## Telerik
 We have had successfully tried Telerik UI for ASP.NET AJAX and looked through thread-abort semantics without finding any obvious issues.
 ## Syncfusion
-Syncfusion Essential for ASP.NET Web Forms requires postprocessing via the [DesignerAttributeRewriter](https://github.com/CoreForms/MigrationSupport). Once this is done, you should be able to start your application. Thread abort semantics have not been verified.
+Syncfusion Essential for ASP.NET Web Forms is not compatible with CoreForms v6.0 due to deep integrtion with the System.ComponentModel.Designer implementation.
 ## DevExpress
 ASP.NET Web Forms Controls: No practical experience
 ## Infragistics
