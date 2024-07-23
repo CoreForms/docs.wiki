@@ -18,6 +18,7 @@ The following features are unavailable in CoreForms, and will probably remain so
 * ASP.NET Request Tracing
 * Out of Process Session State (ASP.NET Session State Server)
 * Windows Performance Counters
+  * see [Metrics](https://github.com/CoreForms/docs/wiki/Metrics) for a replacement based on `System.Diagnostics.Metrics`
 * WMI Events
 * WebSockets based on IIS -> Can be replaced with ASP.NET Core WebSockets
 * Settings in web.config based on IIS -> Can be replaced with ASP.NET Core features
